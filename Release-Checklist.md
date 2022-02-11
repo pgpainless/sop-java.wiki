@@ -7,9 +7,5 @@
 * create signed tag: `git tag -s $SOP_VERSION -m "SOP-Java $PGPAINLESS_VERSION"`
 * clean the repository: `git clean -x -d -f`
 * release to maven central: `gradle publish publishToMavenLocal`
-* Generate javadoc and code coverage report: `gradle javadocAll jacocoRootReport`
-* publish javadoc to /releases/X.X.X/
-* publish jacocoRootReport to /releases/X.X.X/
-* update /releases/latest link
 * start next snapshot by bumping version in `version.gradle` and setting `isSnapshot = true`
 * push to the repository: `git push && git push --tags`
