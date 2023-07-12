@@ -1,5 +1,5 @@
 * Update `CHANGELOG.md`
-* SOP spec bump? Update badges in `README.md` files
+* SOP spec bump? Update badges in `README.md` files.
 * Check if code is in good shape -> `gradle check javadocAll`
 * Stable release? -> `git checkout -b release/X.Y`
 * Set the version in `version.gradle`. Don't forget to set `isSnapshot = false`
